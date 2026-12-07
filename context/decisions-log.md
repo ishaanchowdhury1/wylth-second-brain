@@ -10,3 +10,4 @@
 | 2026-12-07 | All product claims come only from `context/wylth.md` | Avoid made-up features or numbers in a finance brand's content |
 | 2026-12-07 | Reel focuses on MFD business efficiency, not investor returns | Keeps the reel compliant (no return promises) and on-target for MFDs |
 | 2026-12-07 | Reel format: 9:16, 30–45 sec, opens with Kallaway's three aligned hooks | Required by the assignment brief |
+| 2026-12-08 | Chose Hook A: "Your best client just redeemed everything — and you found out last." | Strongest emotion, one clear subject; Client Pulse closes the loop later in the reel |
