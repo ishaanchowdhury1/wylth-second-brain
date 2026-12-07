@@ -26,7 +26,7 @@
 
 | # | Date | Prompt | Output |
 |---|------|--------|--------|
-| 14 | 2026-12-08 | *(to be filled)* | `projects/wylth-reel/script.md` |
+| 14 | 2026-12-08 | "Read CLAUDE.md. Use the reel-script skill for the project in projects/wylth-reel/brief.md. Give me 3 hook options, pick the best, then the full script, shot list and caption. Save it to projects/wylth-reel/script.md." | 3 hook options, chose Hook A (silent client loss); full 38s script, shot list, caption → `projects/wylth-reel/script.md` |
 
 ## Reusable prompts (copy-paste)
 
