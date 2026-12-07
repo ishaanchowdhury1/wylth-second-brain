@@ -59,8 +59,11 @@ Each line should make the viewer want the next one.
 - [ ] Is it specific (number, time, outcome) rather than vague?
 
 ## 8. Applied to Wylth (example)
-- **Visual:** an MFD switching between 3 exchange portals + Excel + WhatsApp,
-  then the screens collapse into one Wylth dashboard.
+- **Visual:** an MFD's phone buzzes with "Redemption processed — full
+  amount". He freezes and stares at it.
 - **Spoken:** "Your best client just redeemed everything, and you found out last."
 - **Text:** "Lost a client silently?"
-→ One subject (MFD losing clients), one question (how do I see it coming?).
+→ All three point to ONE idea (an MFD losing a client without warning),
+and they open ONE question (how do I see it coming?).
+→ The answer later in the reel: Wylth's Client Pulse flags at-risk
+clients before they redeem.
